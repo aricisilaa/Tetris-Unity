@@ -1,0 +1,4 @@
+repository "Tetris3 2025-03-10_20-10-04/Tetris3-kopya@18968101262703@cloud"
+  path "/"
+    br "/main"
+    co "/main"
